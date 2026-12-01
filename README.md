@@ -23,12 +23,12 @@ This page is our rolling paper (롤링페이퍼): every student wrote a message 
 ## 💐 To
 
 | | |
-|---|---|
-| 🎓 **Prof. Hanseup Kim** | Department Chair, who made the program happen |
-| 🎓 **Prof. Moses** | who looked after us from the first day |
-| 🥾 **Prof. Benoit** | who came with us from the Asia Campus and led the hikes |
-| 🚐 **Mr. John** | our guide, driver, and steak chef |
-| 🚐 **Mr. Bob** | our guide, driver, and quiz-game host |
+| :--- | :--- |
+| 🎓 **[Prof. Hanseup Kim](https://profiles.faculty.utah.edu/u0682681)** | Department Chair, Electrical & Computer Engineering |
+| 🎓 **[Prof. Moses Noh](https://profiles.faculty.utah.edu/u0815134)** | Research Assistant Professor, Electrical & Computer Engineering |
+| 🥾 **[Prof. Evan Benoit](https://asiacampus.utah.edu/faculty-directory/evan-benoit/)** | Assistant Professor (Lecturer), Utah Asia Campus |
+| 🧭 **Mr. John** | Program Coordinator & Tour Guide |
+| 🧭 **Mr. Bob** | Program Coordinator & Tour Guide |
 
 ## ✍️ From
 
