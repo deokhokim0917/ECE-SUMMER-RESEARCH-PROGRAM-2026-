@@ -26,7 +26,7 @@ Special thanks to everyone who made this program possible and supported us throu
 
 - 🎓 **[Prof. Hanseup Kim](https://profiles.faculty.utah.edu/u0682681)**
 - 🎓 **[Prof. Moses Noh](https://profiles.faculty.utah.edu/u0815134)**
-- 🥾 **[Prof. Evan Benoit](https://asiacampus.utah.edu/faculty-directory/evan-benoit/)**
+- 🎓 **[Prof. Evan Benoit](https://asiacampus.utah.edu/faculty-directory/evan-benoit/)**
 - 🧭 **Mr. John**
 - 🧭 **Mr. Bob**
 
