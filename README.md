@@ -20,15 +20,15 @@ This page is our rolling paper (롤링페이퍼): every student wrote a message 
   <img src="assets/preview.png" alt="Preview of the thank-you board" width="900">
 </p>
 
-## 💐 To
+## 💐 Acknowledgments
 
-| | |
-| :--- | :--- |
-| 🎓 **[Prof. Hanseup Kim](https://profiles.faculty.utah.edu/u0682681)** | Department Chair, Electrical & Computer Engineering |
-| 🎓 **[Prof. Moses Noh](https://profiles.faculty.utah.edu/u0815134)** | Research Assistant Professor, Electrical & Computer Engineering |
-| 🥾 **[Prof. Evan Benoit](https://asiacampus.utah.edu/faculty-directory/evan-benoit/)** | Assistant Professor (Lecturer), Utah Asia Campus |
-| 🧭 **Mr. John** | Program Coordinator & Tour Guide |
-| 🧭 **Mr. Bob** | Program Coordinator & Tour Guide |
+Special thanks to everyone who made this program possible and supported us throughout the trip:
+
+- 🎓 **[Prof. Hanseup Kim](https://profiles.faculty.utah.edu/u0682681)**
+- 🎓 **[Prof. Moses Noh](https://profiles.faculty.utah.edu/u0815134)**
+- 🥾 **[Prof. Evan Benoit](https://asiacampus.utah.edu/faculty-directory/evan-benoit/)**
+- 🧭 **Mr. John**
+- 🧭 **Mr. Bob**
 
 ## ✍️ From
 
